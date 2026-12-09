@@ -1,0 +1,94 @@
+
+{
+  "pipeline_name": "ecommerce_data_pipeline",
+  "description": "Configuration-driven e-commerce data pipeline",
+  "steps": [
+    {
+      "name": "bronze_ingestion",
+      "script": "src/bronze_ingestion.py",
+      "enabled": true
+    },
+    {
+      "name": "silver_customers",
+      "script": "transformation/silver/silver_customers.py",
+      "enabled": true
+    },
+    {
+      "name": "silver_products",
+      "script": "transformation/silver/silver_products.py",
+      "enabled": true
+    },
+    {
+      "name": "silver_orders",
+      "script": "transformation/silver/silver_orders.py",
+      "enabled": true
+    },
+    {
+      "name": "silver_order_items",
+      "script": "transformation/silver/silver_order_items.py",
+      "enabled": true
+    },
+    {
+      "name": "silver_payments",
+      "script": "transformation/silver/silver_payments.py",
+      "enabled": true
+    },
+    {
+      "name": "silver_shipments",
+      "script": "transformation/silver/silver_shipments.py",
+      "enabled": true
+    },
+    {
+      "name": "silver_returns",
+      "script": "transformation/silver/silver_returns.py",
+      "enabled": true
+    },
+    {
+      "name": "silver_events",
+      "script": "transformation/silver/silver_events.py",
+      "enabled": true
+    },
+    {
+  "name": "silver_validation",
+  "script": "validation/validate_all_silver.py",
+  "enabled": true
+},
+    {
+      "name": "fact_orders",
+      "script": "transformation/gold/fact_orders.py",
+      "enabled": true
+    },
+    {
+      "name": "fact_order_items",
+      "script": "transformation/gold/fact_order_items.py",
+      "enabled": true
+    },
+    {
+      "name": "dim_customers",
+      "script": "transformation/gold/dim_customers.py",
+      "enabled": true
+    },
+    {
+      "name": "dim_products",
+      "script": "transformation/gold/dim_products.py",
+      "enabled": true
+    },
+    {
+      "name": "dim_date",
+      "script": "transformation/gold/dim_date.py",
+      "enabled": true
+    },
+    {
+      "name": "gold_validation",
+      "script": "validation/validate_gold.py",
+      "enabled": true
+    },
+    {
+  "name": "duckdb_refresh",
+  "script": "sql/create_database.py",
+  "enabled": true
+}
+    
+  ]
+  
+}

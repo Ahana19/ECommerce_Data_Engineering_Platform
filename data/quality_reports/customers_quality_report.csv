@@ -1,0 +1,8 @@
+dataset,column,row_count,null_count,null_percentage,unique_count,duplicate_count
+customers,customer_id,1000,0,0.0,1000,0
+customers,first_name,1000,0,0.0,15,985
+customers,last_name,1000,0,0.0,10,990
+customers,email,1000,0,0.0,1000,0
+customers,city,1000,0,0.0,8,992
+customers,state,1000,0,0.0,7,993
+customers,signup_date,1000,0,0.0,636,364

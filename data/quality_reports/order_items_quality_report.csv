@@ -1,0 +1,7 @@
+dataset,column,row_count,null_count,null_percentage,unique_count,duplicate_count
+order_items,order_item_id,14938,0,0.0,14938,0
+order_items,order_id,14938,0,0.0,5000,9938
+order_items,product_id,14938,0,0.0,200,14738
+order_items,quantity,14938,0,0.0,3,14935
+order_items,unit_price,14938,0,0.0,14406,532
+order_items,total_price,14938,0,0.0,14621,317

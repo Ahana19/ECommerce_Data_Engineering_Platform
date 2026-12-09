@@ -1,0 +1,7 @@
+dataset,column,row_count,null_count,null_percentage,unique_count,duplicate_count
+products,product_id,200,0,0.0,200,0
+products,product_name,200,0,0.0,137,63
+products,category,200,0,0.0,5,195
+products,brand,200,0,0.0,8,192
+products,price,200,0,0.0,200,0
+products,stock_quantity,200,0,0.0,161,39

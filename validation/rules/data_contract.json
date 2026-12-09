@@ -1,0 +1,356 @@
+{
+  "customers": {
+    "required_columns": [
+      "customer_id",
+      "first_name",
+      "last_name",
+      "email",
+      "city",
+      "state",
+      "signup_date"
+    ],
+    "not_null": [
+      "customer_id",
+      "email",
+      "signup_date"
+    ],
+    "unique": [
+      "customer_id"
+    ],
+    "data_types": {
+      "customer_id": "string",
+      "first_name": "string",
+      "last_name": "string",
+      "email": "string",
+      "city": "string",
+      "state": "string",
+      "signup_date": "date"
+    }
+  },
+
+  "products": {
+    "required_columns": [
+      "product_id",
+      "product_name",
+      "category",
+      "brand",
+      "price",
+      "stock_quantity"
+    ],
+    "not_null": [
+      "product_id",
+      "product_name",
+      "price",
+      "stock_quantity"
+    ],
+    "unique": [
+      "product_id"
+    ],
+    "data_types": {
+      "product_id": "string",
+      "product_name": "string",
+      "category": "string",
+      "brand": "string",
+      "price": "numeric",
+      "stock_quantity": "numeric"
+    },
+    "ranges": {
+      "price": {
+        "minimum": 0
+      },
+      "stock_quantity": {
+        "minimum": 0
+      }
+    }
+  },
+
+  "orders": {
+    "required_columns": [
+      "order_id",
+      "customer_id",
+      "order_date",
+      "order_status",
+      "payment_method",
+      "total_amount"
+    ],
+    "not_null": [
+      "order_id",
+      "customer_id",
+      "order_date",
+      "total_amount"
+    ],
+    "unique": [
+      "order_id"
+    ],
+    "data_types": {
+      "order_id": "string",
+      "customer_id": "string",
+      "order_date": "date",
+      "order_status": "string",
+      "payment_method": "string",
+      "total_amount": "numeric"
+    },
+    "allowed_values": {
+      "order_status": [
+        "Delivered",
+        "Shipped",
+        "Returned",
+        "Cancelled",
+        "Processing"
+      ],
+      "payment_method": [
+        "Cash On Delivery",
+        "Upi",
+        "Debit Card",
+        "Credit Card",
+        "Net Banking"
+      ]
+    },
+    "ranges": {
+      "total_amount": {
+        "minimum": 0
+      }
+    },
+    "relationships": [
+      {
+        "column": "customer_id",
+        "references_dataset": "customers",
+        "references_column": "customer_id"
+      }
+    ]
+  },
+
+  "order_items": {
+    "required_columns": [
+      "order_item_id",
+      "order_id",
+      "product_id",
+      "quantity",
+      "unit_price"
+    ],
+    "not_null": [
+      "order_item_id",
+      "order_id",
+      "product_id",
+      "quantity",
+      "unit_price"
+    ],
+    "unique": [
+      "order_item_id"
+    ],
+    "data_types": {
+      "order_item_id": "string",
+      "order_id": "string",
+      "product_id": "string",
+      "quantity": "numeric",
+      "unit_price": "numeric"
+    },
+    "ranges": {
+      "quantity": {
+        "minimum": 0,
+        "exclusive_minimum": true
+      },
+      "unit_price": {
+        "minimum": 0
+      }
+    },
+    "relationships": [
+      {
+        "column": "order_id",
+        "references_dataset": "orders",
+        "references_column": "order_id"
+      },
+      {
+        "column": "product_id",
+        "references_dataset": "products",
+        "references_column": "product_id"
+      }
+    ]
+  },
+
+  "payments": {
+    "required_columns": [
+      "payment_id",
+      "order_id",
+      "payment_method",
+      "payment_status",
+      "amount",
+      "payment_date"
+    ],
+    "not_null": [
+      "payment_id",
+      "order_id",
+      "payment_method",
+      "payment_status",
+      "amount"
+    ],
+    "unique": [
+      "payment_id"
+    ],
+    "data_types": {
+      "payment_id": "string",
+      "order_id": "string",
+      "payment_method": "string",
+      "payment_status": "string",
+      "amount": "numeric",
+      "payment_date": "date"
+    },
+    "ranges": {
+      "amount": {
+        "minimum": 0
+      }
+    },
+    "allowed_values": {
+      "payment_status": [
+        "Success",
+        "Pending",
+        "Failed",
+        "Refunded"
+      ]
+    },
+    "relationships": [
+      {
+        "column": "order_id",
+        "references_dataset": "orders",
+        "references_column": "order_id"
+      }
+    ]
+  },
+
+  "shipments": {
+    "required_columns": [
+      "shipment_id",
+      "order_id",
+      "carrier",
+      "shipment_status",
+      "shipment_date",
+      "delivery_date"
+    ],
+    "not_null": [
+      "shipment_id",
+      "order_id",
+      "shipment_date"
+    ],
+    "unique": [
+      "shipment_id"
+    ],
+    "data_types": {
+      "shipment_id": "string",
+      "order_id": "string",
+      "carrier": "string",
+      "shipment_status": "string",
+      "shipment_date": "date",
+      "delivery_date": "date"
+    },
+    "allowed_values": {
+      "shipment_status": [
+        "Delivered",
+        "Shipped",
+        "In Transit",
+        "Returned",
+        "Out For Delivery"
+      ]
+    },
+    "relationships": [
+      {
+        "column": "order_id",
+        "references_dataset": "orders",
+        "references_column": "order_id"
+      }
+    ]
+  },
+
+  "returns": {
+    "required_columns": [
+      "return_id",
+      "order_id",
+      "return_type",
+      "reason",
+      "return_date",
+      "refund_amount"
+    ],
+    "not_null": [
+      "return_id",
+      "order_id",
+      "return_type",
+      "return_date"
+    ],
+    "unique": [
+      "return_id"
+    ],
+    "data_types": {
+      "return_id": "string",
+      "order_id": "string",
+      "return_type": "string",
+      "reason": "string",
+      "return_date": "date",
+      "refund_amount": "numeric"
+    },
+    "ranges": {
+      "refund_amount": {
+        "minimum": 0
+      }
+    },
+    "allowed_values": {
+      "return_type": [
+        "Return",
+        "Cancellation"
+      ]
+    },
+    "relationships": [
+      {
+        "column": "order_id",
+        "references_dataset": "orders",
+        "references_column": "order_id"
+      }
+    ]
+  },
+
+  "events": {
+    "required_columns": [
+      "event_id",
+      "customer_id",
+      "product_id",
+      "event_type",
+      "event_timestamp",
+      "search_term"
+    ],
+    "not_null": [
+      "event_id",
+      "event_timestamp",
+      "event_type"
+    ],
+    "unique": [
+      "event_id"
+    ],
+    "data_types": {
+      "event_id": "string",
+      "customer_id": "string",
+      "product_id": "string",
+      "event_type": "string",
+      "event_timestamp": "date",
+      "search_term": "string"
+    },
+    "allowed_values": {
+      "event_type": [
+        "product_view",
+        "search",
+        "add_to_cart",
+        "remove_from_cart",
+        "purchase"
+      ]
+    },
+    "relationships": [
+      {
+        "column": "customer_id",
+        "references_dataset": "customers",
+        "references_column": "customer_id"
+      },
+      {
+        "column": "product_id",
+        "references_dataset": "products",
+        "references_column": "product_id"
+      }
+    ]
+  }
+}

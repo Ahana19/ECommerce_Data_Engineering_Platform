@@ -1,0 +1,7 @@
+dataset,column,row_count,null_count,null_percentage,unique_count,duplicate_count
+returns,return_id,600,0,0.0,600,0
+returns,order_id,600,0,0.0,600,0
+returns,return_type,600,0,0.0,2,598
+returns,return_date,600,0,0.0,413,187
+returns,reason,600,0,0.0,6,594
+returns,refund_amount,600,0,0.0,599,1

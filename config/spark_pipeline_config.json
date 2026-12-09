@@ -1,0 +1,72 @@
+
+{
+  "pipeline_name": "ecommerce_pyspark_pipeline",
+  "description": "PySpark-based Silver and Gold transformation pipeline",
+  "steps": [
+    {
+      "name": "silver_customers_spark",
+      "script": "spark/silver_customers_spark.py",
+      "enabled": true
+    },
+    {
+      "name": "silver_products_spark",
+      "script": "spark/silver_products_spark.py",
+      "enabled": true
+    },
+    {
+      "name": "silver_orders_spark",
+      "script": "spark/silver_orders_spark.py",
+      "enabled": true
+    },
+    {
+      "name": "silver_order_items_spark",
+      "script": "spark/silver_order_items_spark.py",
+      "enabled": true
+    },
+    {
+      "name": "silver_payments_spark",
+      "script": "spark/silver_payments_spark.py",
+      "enabled": true
+    },
+    {
+      "name": "silver_shipments_spark",
+      "script": "spark/silver_shipments_spark.py",
+      "enabled": true
+    },
+    {
+      "name": "silver_returns_spark",
+      "script": "spark/silver_returns_spark.py",
+      "enabled": true
+    },
+    {
+      "name": "silver_events_spark",
+      "script": "spark/silver_events_spark.py",
+      "enabled": true
+    },
+    {
+      "name": "fact_orders_spark",
+      "script": "spark/fact_orders_spark.py",
+      "enabled": true
+    },
+    {
+      "name": "fact_order_items_spark",
+      "script": "spark/fact_order_items_spark.py",
+      "enabled": true
+    },
+    {
+      "name": "dim_customers_spark",
+      "script": "spark/dim_customers_spark.py",
+      "enabled": true
+    },
+    {
+      "name": "dim_products_spark",
+      "script": "spark/dim_products_spark.py",
+      "enabled": true
+    },
+    {
+      "name": "dim_date_spark",
+      "script": "spark/dim_date_spark.py",
+      "enabled": true
+    }
+  ]
+}

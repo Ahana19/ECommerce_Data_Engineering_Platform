@@ -1,0 +1,7 @@
+dataset,column,row_count,null_count,null_percentage,unique_count,duplicate_count
+events,event_id,30000,0,0.0,30000,0
+events,event_timestamp,30000,0,0.0,29991,9
+events,customer_id,30000,0,0.0,1000,29000
+events,product_id,30000,4317,14.39,200,29799
+events,event_type,30000,0,0.0,5,29995
+events,search_term,30000,25683,85.61,10,29989

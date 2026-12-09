@@ -1,0 +1,201 @@
+product_id,product_name,category,brand,price,stock_quantity
+1,Vertex Laptop,Electronics,Vertex,1412.82,291
+2,Nova Laptop,Electronics,Nova,355.49,92
+3,Urban Laptop,Electronics,Urban,1997.28,156
+4,Apex Laptop,Electronics,Apex,1034.65,34
+5,Apex Laptop,Electronics,Apex,1432.49,402
+6,Nova Laptop,Electronics,Nova,208.92,162
+7,Apex Laptop,Electronics,Apex,429.7,483
+8,ProMax Laptop,Electronics,ProMax,1687.58,271
+9,Elite Smartphone,Electronics,Elite,1310.13,311
+10,Urban Smartphone,Electronics,Urban,1837.25,189
+11,Vertex Smartphone,Electronics,Vertex,898.3,120
+12,Urban Smartphone,Electronics,Urban,523.58,469
+13,Apex Smartphone,Electronics,Apex,1992.15,404
+14,Nova Smartphone,Electronics,Nova,805.43,54
+15,Zenith Smartphone,Electronics,Zenith,1605.27,318
+16,ProMax Smartphone,Electronics,ProMax,1810.01,20
+17,Vertex Headphones,Electronics,Vertex,527.17,362
+18,ProMax Headphones,Electronics,ProMax,1322.84,390
+19,Urban Headphones,Electronics,Urban,1792.58,325
+20,Elite Headphones,Electronics,Elite,1174.79,347
+21,Zenith Headphones,Electronics,Zenith,921.09,359
+22,Vertex Headphones,Electronics,Vertex,224.56,67
+23,Zenith Headphones,Electronics,Zenith,1288.19,437
+24,Urban Headphones,Electronics,Urban,1852.21,489
+25,Apex Smartwatch,Electronics,Apex,270.37,398
+26,Vertex Smartwatch,Electronics,Vertex,937.1,475
+27,ProMax Smartwatch,Electronics,ProMax,1252.38,304
+28,Apex Smartwatch,Electronics,Apex,1712.49,231
+29,Prime Smartwatch,Electronics,Prime,1305.95,332
+30,Urban Smartwatch,Electronics,Urban,382.02,44
+31,ProMax Smartwatch,Electronics,ProMax,1052.93,499
+32,Zenith Smartwatch,Electronics,Zenith,1007.29,25
+33,Nova Tablet,Electronics,Nova,994.77,420
+34,Vertex Tablet,Electronics,Vertex,656.05,452
+35,ProMax Tablet,Electronics,ProMax,1580.91,369
+36,Elite Tablet,Electronics,Elite,904.8,214
+37,Zenith Tablet,Electronics,Zenith,1494.72,134
+38,Prime Tablet,Electronics,Prime,48.54,13
+39,Apex Tablet,Electronics,Apex,1678.0,488
+40,Prime Tablet,Electronics,Prime,986.99,416
+41,Prime T-Shirt,Fashion,Prime,590.54,86
+42,Nova T-Shirt,Fashion,Nova,1628.45,364
+43,Vertex T-Shirt,Fashion,Vertex,1846.4,221
+44,Apex T-Shirt,Fashion,Apex,805.12,429
+45,Vertex T-Shirt,Fashion,Vertex,1419.88,1
+46,Prime T-Shirt,Fashion,Prime,599.42,335
+47,Nova T-Shirt,Fashion,Nova,324.71,125
+48,Zenith T-Shirt,Fashion,Zenith,1199.71,252
+49,Urban Jeans,Fashion,Urban,1775.52,314
+50,Nova Jeans,Fashion,Nova,841.4,151
+51,Urban Jeans,Fashion,Urban,1587.27,444
+52,Vertex Jeans,Fashion,Vertex,1674.31,147
+53,ProMax Jeans,Fashion,ProMax,1724.21,90
+54,Vertex Jeans,Fashion,Vertex,1337.21,325
+55,ProMax Jeans,Fashion,ProMax,921.96,415
+56,Urban Jeans,Fashion,Urban,1915.29,451
+57,Apex Shoes,Fashion,Apex,1361.04,181
+58,ProMax Shoes,Fashion,ProMax,970.45,356
+59,Prime Shoes,Fashion,Prime,1126.03,55
+60,Nova Shoes,Fashion,Nova,1637.21,30
+61,Urban Shoes,Fashion,Urban,1185.71,408
+62,Apex Shoes,Fashion,Apex,1971.07,380
+63,Vertex Shoes,Fashion,Vertex,761.87,160
+64,ProMax Shoes,Fashion,ProMax,539.73,229
+65,Elite Jacket,Fashion,Elite,341.48,384
+66,Prime Jacket,Fashion,Prime,417.18,158
+67,Prime Jacket,Fashion,Prime,335.85,265
+68,Urban Jacket,Fashion,Urban,1323.31,37
+69,Prime Jacket,Fashion,Prime,1272.89,47
+70,Apex Jacket,Fashion,Apex,617.65,382
+71,Zenith Jacket,Fashion,Zenith,1887.92,452
+72,Prime Jacket,Fashion,Prime,1624.35,67
+73,Elite Dress,Fashion,Elite,456.2,0
+74,Apex Dress,Fashion,Apex,1382.48,292
+75,Apex Dress,Fashion,Apex,157.81,144
+76,Vertex Dress,Fashion,Vertex,1359.78,76
+77,Apex Dress,Fashion,Apex,491.41,402
+78,ProMax Dress,Fashion,ProMax,110.87,10
+79,Urban Dress,Fashion,Urban,50.97,113
+80,Nova Dress,Fashion,Nova,736.26,84
+81,ProMax Chair,Home,ProMax,310.93,143
+82,Zenith Chair,Home,Zenith,1791.15,117
+83,Zenith Chair,Home,Zenith,1035.05,108
+84,Nova Chair,Home,Nova,1867.86,236
+85,Zenith Chair,Home,Zenith,1460.56,388
+86,Apex Chair,Home,Apex,1750.51,401
+87,Urban Chair,Home,Urban,1724.72,260
+88,Prime Chair,Home,Prime,1752.9,150
+89,Vertex Table,Home,Vertex,874.01,154
+90,Nova Table,Home,Nova,1411.42,113
+91,Vertex Table,Home,Vertex,1620.37,457
+92,Prime Table,Home,Prime,1900.43,99
+93,Apex Table,Home,Apex,212.6,145
+94,Urban Table,Home,Urban,1026.36,407
+95,ProMax Table,Home,ProMax,1794.24,478
+96,ProMax Table,Home,ProMax,1341.63,4
+97,Zenith Lamp,Home,Zenith,1042.04,265
+98,ProMax Lamp,Home,ProMax,587.15,144
+99,Apex Lamp,Home,Apex,321.66,112
+100,Prime Lamp,Home,Prime,626.67,215
+101,Apex Lamp,Home,Apex,1248.89,135
+102,Nova Lamp,Home,Nova,1986.76,376
+103,Urban Lamp,Home,Urban,1942.43,498
+104,Zenith Lamp,Home,Zenith,587.2,214
+105,Vertex Bedsheet,Home,Vertex,878.44,453
+106,Nova Bedsheet,Home,Nova,1113.72,218
+107,Elite Bedsheet,Home,Elite,437.48,335
+108,Prime Bedsheet,Home,Prime,103.71,368
+109,Prime Bedsheet,Home,Prime,699.53,57
+110,Nova Bedsheet,Home,Nova,562.72,72
+111,ProMax Bedsheet,Home,ProMax,333.3,140
+112,Vertex Bedsheet,Home,Vertex,1719.58,336
+113,Vertex Curtains,Home,Vertex,854.11,495
+114,Zenith Curtains,Home,Zenith,55.08,264
+115,Prime Curtains,Home,Prime,812.71,261
+116,Apex Curtains,Home,Apex,1653.89,388
+117,Zenith Curtains,Home,Zenith,1015.15,260
+118,ProMax Curtains,Home,ProMax,1162.64,10
+119,Prime Curtains,Home,Prime,580.38,245
+120,Urban Curtains,Home,Urban,512.81,77
+121,Urban Face Cream,Beauty,Urban,210.83,415
+122,Nova Face Cream,Beauty,Nova,1883.52,410
+123,Urban Face Cream,Beauty,Urban,994.29,57
+124,Vertex Face Cream,Beauty,Vertex,728.0,278
+125,Urban Face Cream,Beauty,Urban,1551.34,431
+126,Urban Face Cream,Beauty,Urban,1563.03,401
+127,Urban Face Cream,Beauty,Urban,481.05,488
+128,Zenith Face Cream,Beauty,Zenith,1948.34,85
+129,Zenith Shampoo,Beauty,Zenith,1526.05,15
+130,ProMax Shampoo,Beauty,ProMax,1087.63,162
+131,Nova Shampoo,Beauty,Nova,553.53,415
+132,Prime Shampoo,Beauty,Prime,423.6,43
+133,Prime Shampoo,Beauty,Prime,1481.67,33
+134,Vertex Shampoo,Beauty,Vertex,114.31,232
+135,Zenith Shampoo,Beauty,Zenith,493.46,238
+136,Vertex Shampoo,Beauty,Vertex,1714.26,252
+137,Elite Perfume,Beauty,Elite,39.84,133
+138,Zenith Perfume,Beauty,Zenith,668.02,30
+139,Urban Perfume,Beauty,Urban,1695.26,11
+140,Vertex Perfume,Beauty,Vertex,863.2,486
+141,Vertex Perfume,Beauty,Vertex,1573.31,241
+142,Vertex Perfume,Beauty,Vertex,1599.24,73
+143,ProMax Perfume,Beauty,ProMax,190.16,327
+144,Vertex Perfume,Beauty,Vertex,1912.38,149
+145,Apex Lipstick,Beauty,Apex,40.07,122
+146,Vertex Lipstick,Beauty,Vertex,731.36,147
+147,Urban Lipstick,Beauty,Urban,1814.74,336
+148,Prime Lipstick,Beauty,Prime,1231.02,373
+149,Prime Lipstick,Beauty,Prime,10.19,422
+150,Zenith Lipstick,Beauty,Zenith,1524.36,362
+151,Urban Lipstick,Beauty,Urban,1458.36,251
+152,Nova Lipstick,Beauty,Nova,273.1,394
+153,Apex Face Wash,Beauty,Apex,1334.19,391
+154,ProMax Face Wash,Beauty,ProMax,1084.57,15
+155,Urban Face Wash,Beauty,Urban,1284.18,430
+156,Vertex Face Wash,Beauty,Vertex,1334.68,288
+157,ProMax Face Wash,Beauty,ProMax,1968.12,427
+158,Prime Face Wash,Beauty,Prime,1903.99,359
+159,Nova Face Wash,Beauty,Nova,10.78,239
+160,Apex Face Wash,Beauty,Apex,1472.66,264
+161,Elite Running Shoes,Sports,Elite,95.07,296
+162,Urban Running Shoes,Sports,Urban,653.29,293
+163,Prime Running Shoes,Sports,Prime,957.07,461
+164,Elite Running Shoes,Sports,Elite,969.91,329
+165,Vertex Running Shoes,Sports,Vertex,302.63,158
+166,Elite Running Shoes,Sports,Elite,218.31,64
+167,Urban Running Shoes,Sports,Urban,158.16,149
+168,Urban Running Shoes,Sports,Urban,801.77,156
+169,Nova Cricket Bat,Sports,Nova,108.54,459
+170,Apex Cricket Bat,Sports,Apex,689.44,464
+171,Urban Cricket Bat,Sports,Urban,1855.84,285
+172,Vertex Cricket Bat,Sports,Vertex,1039.61,269
+173,Zenith Cricket Bat,Sports,Zenith,1385.65,343
+174,Elite Cricket Bat,Sports,Elite,1487.34,286
+175,Vertex Cricket Bat,Sports,Vertex,1856.31,372
+176,ProMax Cricket Bat,Sports,ProMax,1437.14,500
+177,Nova Football,Sports,Nova,662.11,63
+178,Nova Football,Sports,Nova,419.9,209
+179,ProMax Football,Sports,ProMax,1112.75,488
+180,Vertex Football,Sports,Vertex,907.08,321
+181,Elite Football,Sports,Elite,1940.83,273
+182,Nova Football,Sports,Nova,30.67,451
+183,Nova Football,Sports,Nova,936.87,362
+184,Elite Football,Sports,Elite,1939.07,269
+185,ProMax Yoga Mat,Sports,ProMax,1242.58,418
+186,Prime Yoga Mat,Sports,Prime,1755.24,305
+187,Urban Yoga Mat,Sports,Urban,1544.81,195
+188,Nova Yoga Mat,Sports,Nova,1926.15,152
+189,Apex Yoga Mat,Sports,Apex,1951.27,54
+190,Urban Yoga Mat,Sports,Urban,1485.38,147
+191,Apex Yoga Mat,Sports,Apex,1342.71,485
+192,Nova Yoga Mat,Sports,Nova,516.68,274
+193,Nova Dumbbells,Sports,Nova,1043.09,374
+194,ProMax Dumbbells,Sports,ProMax,307.74,347
+195,Prime Dumbbells,Sports,Prime,1517.8,318
+196,Urban Dumbbells,Sports,Urban,1099.26,176
+197,Prime Dumbbells,Sports,Prime,127.6,286
+198,ProMax Dumbbells,Sports,ProMax,675.41,432
+199,Apex Dumbbells,Sports,Apex,1776.23,318
+200,Vertex Dumbbells,Sports,Vertex,597.59,396

@@ -1,0 +1,601 @@
+return_id,order_id,return_type,return_date,reason,refund_amount
+1,13,Cancellation,2024-10-30,Quality Issue,2409.79
+2,21,Cancellation,2024-11-05,Late Delivery,2691.96
+3,23,Cancellation,2025-06-06,Product Not as Expected,1781.11
+4,28,Cancellation,2025-11-15,Quality Issue,3715.2
+5,57,Cancellation,2024-10-04,Changed Mind,1211.44
+6,66,Cancellation,2024-05-11,Late Delivery,4444.56
+7,80,Cancellation,2024-06-13,Late Delivery,4150.91
+8,115,Return,2024-09-23,Damaged Product,1699.17
+9,126,Return,2024-03-14,Changed Mind,2620.83
+10,128,Cancellation,2025-03-07,Changed Mind,401.4
+11,178,Cancellation,2024-09-08,Damaged Product,4625.79
+12,189,Return,2025-06-11,Damaged Product,4061.69
+13,215,Cancellation,2024-06-04,Quality Issue,3648.66
+14,223,Return,2025-08-30,Quality Issue,1193.64
+15,241,Cancellation,2024-10-19,Product Not as Expected,1912.33
+16,248,Cancellation,2024-02-09,Wrong Product,2497.79
+17,251,Cancellation,2025-10-08,Quality Issue,2136.7
+18,262,Return,2024-09-20,Damaged Product,2126.29
+19,263,Return,2025-10-25,Product Not as Expected,2789.73
+20,277,Return,2025-06-17,Wrong Product,1191.17
+21,292,Return,2024-05-01,Product Not as Expected,3937.95
+22,296,Cancellation,2025-10-29,Wrong Product,1703.88
+23,303,Return,2024-08-30,Damaged Product,1548.13
+24,305,Return,2024-01-25,Wrong Product,2773.97
+25,317,Return,2025-08-22,Damaged Product,3715.9
+26,326,Cancellation,2024-02-24,Changed Mind,2079.26
+27,328,Cancellation,2024-05-18,Quality Issue,1613.49
+28,332,Cancellation,2025-04-03,Changed Mind,2057.69
+29,354,Return,2024-11-23,Late Delivery,4825.58
+30,355,Return,2025-06-24,Late Delivery,3692.93
+31,357,Cancellation,2024-07-02,Changed Mind,4700.1
+32,359,Cancellation,2025-04-27,Damaged Product,4288.36
+33,365,Cancellation,2024-11-25,Late Delivery,202.9
+34,377,Cancellation,2024-07-10,Product Not as Expected,615.57
+35,378,Return,2024-07-15,Late Delivery,4348.9
+36,384,Return,2024-07-19,Late Delivery,2789.71
+37,394,Return,2024-08-13,Wrong Product,867.39
+38,400,Return,2024-11-16,Changed Mind,3409.67
+39,409,Cancellation,2025-10-23,Late Delivery,367.36
+40,412,Return,2025-09-27,Late Delivery,2778.26
+41,424,Cancellation,2025-01-08,Damaged Product,4802.29
+42,438,Return,2025-09-25,Quality Issue,1565.37
+43,444,Cancellation,2025-02-09,Wrong Product,1310.73
+44,450,Cancellation,2025-08-21,Quality Issue,3396.35
+45,461,Cancellation,2025-04-24,Product Not as Expected,4893.45
+46,472,Return,2025-10-01,Late Delivery,2005.21
+47,475,Return,2024-03-08,Changed Mind,209.93
+48,481,Cancellation,2025-06-03,Damaged Product,2544.31
+49,498,Return,2025-04-05,Changed Mind,1596.41
+50,503,Cancellation,2025-02-24,Damaged Product,2072.28
+51,509,Cancellation,2024-06-21,Late Delivery,2307.08
+52,533,Cancellation,2024-10-28,Late Delivery,1354.42
+53,534,Cancellation,2025-03-21,Changed Mind,4863.92
+54,535,Cancellation,2024-11-17,Late Delivery,4801.46
+55,545,Return,2024-03-05,Wrong Product,1205.52
+56,546,Cancellation,2025-06-07,Changed Mind,4735.3
+57,558,Return,2025-12-01,Changed Mind,3824.02
+58,560,Return,2025-07-25,Wrong Product,125.92
+59,572,Cancellation,2025-03-01,Late Delivery,666.02
+60,574,Return,2024-07-05,Wrong Product,3598.52
+61,577,Cancellation,2025-05-29,Product Not as Expected,1810.6
+62,614,Cancellation,2025-11-28,Late Delivery,2265.65
+63,615,Return,2026-01-08,Quality Issue,2378.72
+64,629,Return,2024-05-15,Late Delivery,2635.12
+65,630,Return,2024-04-25,Quality Issue,533.71
+66,663,Return,2024-07-14,Changed Mind,674.37
+67,667,Cancellation,2025-02-09,Wrong Product,2625.41
+68,669,Return,2024-06-08,Damaged Product,232.58
+69,673,Return,2026-01-17,Wrong Product,2764.74
+70,677,Cancellation,2025-09-14,Late Delivery,4085.86
+71,682,Cancellation,2024-07-30,Wrong Product,3541.63
+72,684,Return,2024-11-20,Wrong Product,2454.25
+73,689,Cancellation,2025-02-07,Changed Mind,1876.14
+74,691,Cancellation,2024-01-15,Late Delivery,2334.94
+75,699,Cancellation,2024-12-15,Product Not as Expected,2893.3
+76,703,Cancellation,2024-07-10,Damaged Product,2200.59
+77,711,Cancellation,2024-05-29,Late Delivery,3211.99
+78,716,Return,2025-02-09,Product Not as Expected,1974.17
+79,717,Return,2025-03-27,Quality Issue,2342.92
+80,719,Return,2025-02-16,Quality Issue,2304.27
+81,728,Cancellation,2025-06-14,Damaged Product,4907.61
+82,739,Return,2025-01-21,Damaged Product,2937.62
+83,742,Cancellation,2025-07-12,Wrong Product,3513.45
+84,743,Return,2026-01-11,Changed Mind,3034.6
+85,746,Return,2025-02-09,Quality Issue,79.21
+86,749,Return,2025-07-06,Late Delivery,957.88
+87,761,Return,2024-05-21,Product Not as Expected,1550.64
+88,765,Cancellation,2025-03-31,Changed Mind,638.75
+89,767,Cancellation,2024-04-01,Damaged Product,4144.88
+90,783,Return,2025-05-27,Changed Mind,4622.95
+91,786,Return,2025-12-26,Wrong Product,3243.89
+92,795,Return,2025-06-15,Damaged Product,2998.07
+93,810,Cancellation,2024-07-04,Quality Issue,4171.75
+94,834,Return,2024-03-12,Changed Mind,2092.89
+95,841,Cancellation,2025-08-18,Damaged Product,675.91
+96,856,Return,2025-04-25,Quality Issue,386.24
+97,868,Cancellation,2024-05-31,Product Not as Expected,4928.3
+98,872,Return,2024-08-27,Changed Mind,4382.97
+99,881,Return,2024-08-19,Changed Mind,474.35
+100,884,Cancellation,2024-05-01,Late Delivery,4591.71
+101,890,Cancellation,2024-04-19,Product Not as Expected,2936.97
+102,902,Cancellation,2025-08-18,Quality Issue,2336.4
+103,919,Return,2025-04-19,Product Not as Expected,649.68
+104,923,Cancellation,2024-09-13,Late Delivery,4385.32
+105,924,Return,2024-04-22,Damaged Product,2422.17
+106,933,Cancellation,2024-04-20,Wrong Product,2524.0
+107,952,Return,2024-03-05,Product Not as Expected,2040.28
+108,959,Return,2025-05-08,Changed Mind,551.84
+109,967,Cancellation,2024-03-04,Changed Mind,1621.42
+110,980,Return,2025-06-14,Wrong Product,3788.61
+111,998,Cancellation,2025-06-06,Quality Issue,259.8
+112,999,Return,2025-01-18,Damaged Product,889.87
+113,1008,Cancellation,2024-04-07,Quality Issue,4280.21
+114,1016,Return,2024-07-19,Changed Mind,629.56
+115,1037,Cancellation,2024-07-12,Late Delivery,1123.01
+116,1044,Cancellation,2024-01-09,Quality Issue,3986.36
+117,1047,Cancellation,2024-10-09,Damaged Product,669.94
+118,1050,Return,2024-11-17,Quality Issue,4475.73
+119,1055,Return,2024-10-30,Changed Mind,3698.76
+120,1066,Cancellation,2024-12-03,Damaged Product,4459.41
+121,1070,Return,2024-10-23,Product Not as Expected,3247.54
+122,1082,Return,2025-03-30,Product Not as Expected,731.73
+123,1091,Return,2024-11-26,Late Delivery,1903.99
+124,1096,Return,2025-05-29,Late Delivery,2390.43
+125,1099,Return,2024-02-08,Wrong Product,3287.8
+126,1102,Return,2024-05-13,Damaged Product,2885.6
+127,1111,Return,2025-11-03,Wrong Product,1020.24
+128,1122,Cancellation,2024-11-13,Quality Issue,3362.94
+129,1124,Return,2024-10-07,Damaged Product,4812.83
+130,1129,Return,2025-07-13,Wrong Product,2715.32
+131,1130,Cancellation,2025-03-18,Quality Issue,1114.25
+132,1153,Return,2024-03-12,Wrong Product,1090.85
+133,1157,Cancellation,2024-06-11,Late Delivery,2555.24
+134,1168,Cancellation,2025-05-12,Damaged Product,2445.28
+135,1178,Cancellation,2024-04-22,Quality Issue,1155.66
+136,1181,Cancellation,2025-12-20,Damaged Product,1231.41
+137,1185,Cancellation,2025-02-08,Product Not as Expected,1266.6
+138,1196,Cancellation,2024-08-24,Quality Issue,2740.88
+139,1201,Return,2024-12-06,Changed Mind,1226.99
+140,1209,Cancellation,2024-05-06,Quality Issue,4518.69
+141,1222,Cancellation,2024-02-02,Late Delivery,380.45
+142,1228,Cancellation,2025-06-28,Quality Issue,3751.54
+143,1230,Cancellation,2024-09-17,Late Delivery,3262.5
+144,1237,Return,2025-09-12,Late Delivery,4642.01
+145,1243,Return,2025-01-23,Changed Mind,2228.37
+146,1255,Return,2025-11-24,Quality Issue,1319.68
+147,1273,Cancellation,2024-09-05,Product Not as Expected,3688.59
+148,1275,Return,2025-06-15,Damaged Product,1313.46
+149,1277,Return,2025-03-21,Wrong Product,4215.82
+150,1284,Return,2024-05-09,Damaged Product,4737.86
+151,1287,Cancellation,2024-05-25,Damaged Product,4752.87
+152,1303,Cancellation,2025-09-21,Product Not as Expected,4322.29
+153,1313,Return,2025-12-12,Damaged Product,2692.92
+154,1330,Return,2026-01-06,Product Not as Expected,1448.71
+155,1336,Return,2024-05-18,Late Delivery,2384.0
+156,1337,Return,2025-05-26,Product Not as Expected,1696.37
+157,1344,Cancellation,2025-02-08,Changed Mind,4498.03
+158,1351,Cancellation,2025-09-16,Late Delivery,940.46
+159,1352,Return,2025-04-20,Changed Mind,4031.0
+160,1362,Return,2025-01-05,Late Delivery,241.2
+161,1375,Cancellation,2024-08-21,Changed Mind,4478.57
+162,1383,Cancellation,2025-09-22,Late Delivery,2966.89
+163,1384,Return,2024-04-23,Late Delivery,2507.87
+164,1387,Return,2024-10-07,Damaged Product,1905.81
+165,1389,Return,2025-12-23,Changed Mind,1835.04
+166,1406,Cancellation,2024-01-12,Wrong Product,3387.48
+167,1411,Cancellation,2025-06-13,Quality Issue,2107.21
+168,1416,Cancellation,2024-12-09,Changed Mind,1084.07
+169,1418,Return,2025-10-01,Wrong Product,2028.43
+170,1448,Cancellation,2024-12-10,Damaged Product,1519.35
+171,1450,Return,2025-07-11,Late Delivery,957.63
+172,1454,Cancellation,2025-05-19,Changed Mind,2557.61
+173,1467,Return,2025-03-27,Wrong Product,1076.77
+174,1470,Return,2024-07-23,Product Not as Expected,4937.69
+175,1475,Return,2026-01-07,Late Delivery,2924.01
+176,1476,Cancellation,2025-07-22,Changed Mind,1992.24
+177,1483,Return,2024-06-28,Wrong Product,2290.28
+178,1487,Cancellation,2025-04-20,Wrong Product,2897.61
+179,1509,Return,2024-10-10,Wrong Product,4476.37
+180,1511,Cancellation,2024-12-06,Quality Issue,2157.96
+181,1514,Cancellation,2024-08-15,Product Not as Expected,3119.51
+182,1523,Return,2025-08-01,Product Not as Expected,2919.23
+183,1531,Cancellation,2025-12-07,Product Not as Expected,261.93
+184,1543,Cancellation,2024-08-18,Late Delivery,547.93
+185,1546,Return,2024-07-03,Changed Mind,2661.28
+186,1555,Cancellation,2025-06-22,Quality Issue,957.29
+187,1564,Return,2025-05-08,Quality Issue,1288.19
+188,1573,Cancellation,2024-08-18,Wrong Product,1273.54
+189,1583,Return,2025-12-14,Wrong Product,2354.67
+190,1592,Return,2024-11-12,Quality Issue,1126.1
+191,1599,Cancellation,2024-10-21,Damaged Product,950.51
+192,1614,Cancellation,2024-04-19,Quality Issue,2967.42
+193,1641,Return,2025-06-28,Late Delivery,2494.44
+194,1654,Cancellation,2025-07-15,Changed Mind,1043.61
+195,1657,Cancellation,2024-03-02,Product Not as Expected,2637.98
+196,1664,Return,2024-06-25,Damaged Product,2299.4
+197,1687,Return,2025-08-23,Quality Issue,947.96
+198,1697,Return,2025-09-25,Product Not as Expected,2405.87
+199,1700,Cancellation,2025-01-04,Quality Issue,3936.53
+200,1701,Return,2024-12-05,Product Not as Expected,3241.41
+201,1708,Return,2024-04-05,Quality Issue,651.12
+202,1711,Return,2025-11-16,Damaged Product,362.73
+203,1716,Cancellation,2025-07-01,Quality Issue,3786.9
+204,1721,Cancellation,2025-06-12,Damaged Product,563.85
+205,1723,Return,2024-04-07,Damaged Product,1125.22
+206,1725,Cancellation,2024-08-20,Wrong Product,2248.7
+207,1756,Return,2025-08-18,Damaged Product,528.59
+208,1784,Cancellation,2024-07-26,Changed Mind,1900.21
+209,1794,Cancellation,2024-03-23,Product Not as Expected,2325.28
+210,1804,Return,2025-11-25,Wrong Product,3321.81
+211,1809,Return,2024-04-23,Changed Mind,166.24
+212,1810,Return,2025-10-17,Changed Mind,3811.62
+213,1811,Cancellation,2025-07-17,Product Not as Expected,4079.79
+214,1836,Cancellation,2025-09-04,Wrong Product,3373.88
+215,1850,Return,2025-09-14,Wrong Product,2277.58
+216,1855,Cancellation,2025-02-10,Changed Mind,3090.59
+217,1883,Return,2025-02-03,Late Delivery,3435.15
+218,1889,Cancellation,2026-01-01,Product Not as Expected,2247.03
+219,1901,Cancellation,2025-04-27,Late Delivery,2353.83
+220,1903,Cancellation,2024-06-16,Changed Mind,1893.46
+221,1904,Cancellation,2025-10-10,Changed Mind,3583.64
+222,1915,Cancellation,2024-06-19,Product Not as Expected,301.85
+223,1925,Return,2025-11-29,Changed Mind,2016.42
+224,1929,Cancellation,2024-12-22,Damaged Product,1981.82
+225,1931,Return,2024-12-08,Quality Issue,4316.71
+226,1933,Return,2025-02-18,Changed Mind,4417.89
+227,1937,Cancellation,2024-03-22,Changed Mind,2921.27
+228,1941,Cancellation,2025-07-20,Late Delivery,1157.43
+229,1942,Cancellation,2025-01-08,Quality Issue,4937.83
+230,1946,Return,2025-04-05,Product Not as Expected,627.44
+231,1951,Cancellation,2024-05-12,Quality Issue,2555.63
+232,1954,Cancellation,2024-11-15,Changed Mind,4743.82
+233,1955,Cancellation,2024-04-25,Wrong Product,2701.12
+234,1957,Cancellation,2024-09-10,Late Delivery,935.31
+235,1958,Cancellation,2024-07-12,Quality Issue,231.46
+236,1960,Cancellation,2024-06-08,Damaged Product,4686.47
+237,1965,Return,2024-04-05,Quality Issue,3198.26
+238,1979,Cancellation,2024-09-26,Changed Mind,4839.13
+239,2001,Return,2024-02-03,Changed Mind,2790.22
+240,2017,Return,2025-12-21,Product Not as Expected,3808.21
+241,2020,Return,2025-04-17,Quality Issue,3319.36
+242,2028,Cancellation,2025-03-11,Quality Issue,3865.64
+243,2035,Cancellation,2024-06-18,Product Not as Expected,877.71
+244,2062,Cancellation,2025-04-08,Wrong Product,2810.52
+245,2076,Return,2024-06-05,Product Not as Expected,3191.21
+246,2084,Cancellation,2025-11-06,Wrong Product,2919.86
+247,2096,Return,2024-06-05,Damaged Product,2906.8
+248,2099,Return,2025-10-29,Wrong Product,3549.7
+249,2108,Cancellation,2025-09-07,Changed Mind,4774.41
+250,2114,Return,2024-10-19,Damaged Product,4887.26
+251,2121,Return,2024-09-02,Changed Mind,3908.03
+252,2132,Return,2025-07-22,Changed Mind,2411.43
+253,2136,Cancellation,2024-04-29,Product Not as Expected,2209.5
+254,2139,Cancellation,2024-03-12,Wrong Product,4363.62
+255,2155,Cancellation,2024-01-08,Damaged Product,4195.45
+256,2158,Return,2025-07-22,Wrong Product,341.61
+257,2164,Return,2026-01-16,Damaged Product,4076.59
+258,2174,Return,2025-02-27,Late Delivery,2785.54
+259,2184,Return,2024-02-08,Damaged Product,4049.46
+260,2188,Cancellation,2025-09-12,Damaged Product,2620.21
+261,2191,Cancellation,2025-05-29,Damaged Product,1793.95
+262,2193,Return,2024-04-19,Quality Issue,2645.02
+263,2202,Cancellation,2024-09-14,Damaged Product,4903.79
+264,2207,Cancellation,2024-05-21,Late Delivery,1830.36
+265,2209,Return,2024-02-19,Wrong Product,1127.83
+266,2214,Cancellation,2024-06-04,Quality Issue,583.21
+267,2222,Cancellation,2024-06-30,Quality Issue,181.37
+268,2226,Return,2025-06-10,Changed Mind,2955.6
+269,2228,Cancellation,2025-08-10,Changed Mind,4389.46
+270,2231,Return,2024-08-22,Damaged Product,3017.12
+271,2239,Return,2024-12-23,Changed Mind,3823.08
+272,2241,Return,2025-06-06,Quality Issue,3068.58
+273,2246,Return,2025-12-15,Damaged Product,384.12
+274,2248,Return,2025-12-14,Product Not as Expected,4891.71
+275,2249,Return,2024-02-21,Quality Issue,3019.05
+276,2255,Return,2025-11-13,Quality Issue,1415.68
+277,2257,Return,2024-07-08,Damaged Product,1092.37
+278,2264,Return,2024-05-01,Late Delivery,2751.78
+279,2271,Cancellation,2025-09-06,Late Delivery,2877.63
+280,2279,Cancellation,2024-08-18,Damaged Product,3054.84
+281,2280,Return,2025-04-20,Changed Mind,3993.36
+282,2289,Return,2025-03-07,Changed Mind,1288.7
+283,2298,Return,2025-12-11,Wrong Product,1278.86
+284,2318,Cancellation,2024-01-23,Damaged Product,3036.43
+285,2331,Cancellation,2025-05-06,Damaged Product,4707.61
+286,2333,Return,2024-09-16,Damaged Product,3673.86
+287,2335,Cancellation,2025-01-02,Product Not as Expected,3446.09
+288,2343,Cancellation,2024-02-11,Changed Mind,2024.29
+289,2344,Return,2024-03-17,Wrong Product,1377.72
+290,2352,Cancellation,2025-04-21,Damaged Product,255.75
+291,2355,Return,2024-07-19,Quality Issue,1074.97
+292,2360,Cancellation,2025-11-16,Quality Issue,4893.26
+293,2362,Return,2025-06-18,Changed Mind,3661.59
+294,2367,Return,2025-05-17,Damaged Product,665.91
+295,2368,Return,2024-02-01,Damaged Product,3663.47
+296,2383,Return,2024-02-10,Late Delivery,3474.2
+297,2392,Return,2025-10-05,Changed Mind,1198.51
+298,2394,Return,2026-01-12,Late Delivery,2453.37
+299,2399,Return,2025-11-18,Quality Issue,3366.07
+300,2408,Cancellation,2024-11-04,Product Not as Expected,4185.22
+301,2409,Cancellation,2024-08-04,Damaged Product,4559.45
+302,2428,Cancellation,2025-05-17,Quality Issue,1321.91
+303,2456,Cancellation,2025-01-31,Product Not as Expected,3912.53
+304,2460,Return,2024-06-05,Damaged Product,1106.97
+305,2461,Return,2024-05-24,Wrong Product,3223.23
+306,2467,Cancellation,2024-05-10,Wrong Product,4259.28
+307,2503,Cancellation,2024-03-09,Product Not as Expected,2985.78
+308,2504,Cancellation,2024-04-07,Changed Mind,2063.87
+309,2518,Cancellation,2025-12-04,Wrong Product,3263.22
+310,2530,Cancellation,2024-11-08,Changed Mind,2417.4
+311,2535,Return,2025-04-03,Quality Issue,51.69
+312,2537,Cancellation,2024-05-06,Damaged Product,4064.13
+313,2548,Cancellation,2025-06-21,Quality Issue,3190.82
+314,2551,Return,2024-02-10,Changed Mind,3339.1
+315,2554,Return,2025-04-22,Damaged Product,1572.34
+316,2560,Return,2025-04-04,Changed Mind,946.48
+317,2567,Cancellation,2025-07-16,Changed Mind,780.59
+318,2583,Cancellation,2025-01-22,Late Delivery,4650.31
+319,2591,Cancellation,2025-04-26,Changed Mind,815.79
+320,2594,Return,2025-11-19,Product Not as Expected,758.7
+321,2598,Cancellation,2025-09-19,Changed Mind,561.58
+322,2634,Cancellation,2025-01-30,Wrong Product,3146.55
+323,2645,Return,2024-06-27,Quality Issue,1024.28
+324,2650,Cancellation,2025-05-13,Changed Mind,562.79
+325,2671,Cancellation,2025-10-30,Product Not as Expected,4354.49
+326,2677,Return,2024-11-28,Wrong Product,112.37
+327,2680,Return,2025-12-21,Late Delivery,1929.73
+328,2699,Cancellation,2024-04-07,Product Not as Expected,2585.75
+329,2710,Return,2024-05-19,Changed Mind,4440.65
+330,2717,Cancellation,2024-03-30,Quality Issue,126.17
+331,2720,Cancellation,2025-04-22,Damaged Product,81.58
+332,2721,Return,2025-02-12,Changed Mind,1951.73
+333,2726,Return,2024-09-24,Quality Issue,2826.71
+334,2734,Cancellation,2024-11-28,Changed Mind,917.72
+335,2738,Cancellation,2025-03-17,Damaged Product,3029.08
+336,2746,Cancellation,2025-01-14,Damaged Product,2746.27
+337,2754,Return,2025-07-11,Wrong Product,3191.3
+338,2755,Cancellation,2025-09-30,Quality Issue,4453.89
+339,2756,Return,2024-08-06,Product Not as Expected,324.83
+340,2781,Return,2024-09-06,Late Delivery,2650.02
+341,2802,Cancellation,2025-10-08,Late Delivery,3095.21
+342,2804,Cancellation,2025-01-11,Late Delivery,810.12
+343,2807,Return,2024-09-11,Product Not as Expected,333.62
+344,2822,Cancellation,2024-09-16,Quality Issue,543.11
+345,2823,Cancellation,2025-08-17,Quality Issue,4240.81
+346,2829,Cancellation,2025-07-28,Changed Mind,79.06
+347,2831,Cancellation,2024-03-24,Wrong Product,531.81
+348,2834,Cancellation,2025-12-20,Changed Mind,514.58
+349,2835,Return,2024-07-07,Wrong Product,1759.46
+350,2842,Cancellation,2025-11-15,Damaged Product,3688.7
+351,2845,Cancellation,2025-08-02,Quality Issue,174.92
+352,2856,Cancellation,2025-06-06,Quality Issue,857.19
+353,2867,Cancellation,2025-07-11,Product Not as Expected,1082.74
+354,2870,Return,2024-03-25,Product Not as Expected,2609.93
+355,2874,Cancellation,2025-06-10,Product Not as Expected,1165.02
+356,2901,Return,2025-08-26,Wrong Product,3066.54
+357,2905,Return,2025-03-29,Quality Issue,3394.43
+358,2918,Cancellation,2025-08-07,Product Not as Expected,545.87
+359,2927,Return,2025-08-20,Wrong Product,475.72
+360,2933,Return,2025-06-11,Changed Mind,3167.08
+361,2937,Cancellation,2025-12-15,Quality Issue,4029.78
+362,2950,Cancellation,2025-01-17,Quality Issue,2490.99
+363,2967,Return,2024-12-02,Late Delivery,3941.01
+364,2990,Return,2024-09-09,Late Delivery,1309.28
+365,2992,Cancellation,2024-03-05,Wrong Product,4829.42
+366,2996,Return,2025-06-29,Late Delivery,3268.97
+367,3017,Return,2024-10-08,Quality Issue,4352.97
+368,3021,Cancellation,2025-04-20,Damaged Product,4522.61
+369,3022,Cancellation,2024-07-25,Wrong Product,761.61
+370,3026,Return,2024-01-28,Late Delivery,849.08
+371,3027,Return,2025-03-28,Wrong Product,1130.52
+372,3076,Cancellation,2025-01-14,Product Not as Expected,1962.8
+373,3083,Return,2025-08-10,Wrong Product,2264.91
+374,3084,Cancellation,2024-11-26,Damaged Product,2293.91
+375,3086,Return,2024-07-29,Changed Mind,381.25
+376,3098,Return,2025-09-22,Quality Issue,3802.14
+377,3106,Return,2024-03-18,Wrong Product,196.86
+378,3119,Cancellation,2025-12-11,Wrong Product,1942.01
+379,3120,Return,2025-03-12,Late Delivery,3257.84
+380,3124,Return,2025-08-03,Changed Mind,3412.84
+381,3129,Cancellation,2024-09-11,Late Delivery,2591.45
+382,3141,Return,2024-06-04,Quality Issue,2010.03
+383,3144,Return,2024-08-07,Wrong Product,4308.98
+384,3147,Return,2025-09-16,Wrong Product,4191.66
+385,3152,Cancellation,2025-01-28,Changed Mind,897.66
+386,3153,Return,2024-10-24,Damaged Product,4217.02
+387,3157,Cancellation,2025-08-25,Wrong Product,1701.19
+388,3171,Return,2025-04-12,Changed Mind,2803.27
+389,3179,Cancellation,2025-05-19,Wrong Product,978.55
+390,3184,Cancellation,2025-04-22,Damaged Product,3878.2
+391,3199,Return,2025-01-09,Product Not as Expected,517.25
+392,3226,Cancellation,2025-12-22,Late Delivery,3428.77
+393,3228,Cancellation,2025-11-01,Quality Issue,4692.59
+394,3234,Cancellation,2025-01-14,Damaged Product,4565.35
+395,3237,Cancellation,2024-09-02,Quality Issue,1845.09
+396,3240,Return,2025-06-29,Damaged Product,846.64
+397,3242,Cancellation,2024-10-06,Damaged Product,3693.3
+398,3243,Return,2025-06-24,Product Not as Expected,2545.06
+399,3250,Return,2025-06-03,Quality Issue,575.69
+400,3255,Return,2024-02-19,Quality Issue,2074.32
+401,3264,Return,2025-05-05,Late Delivery,504.55
+402,3275,Return,2026-01-06,Damaged Product,2815.26
+403,3289,Cancellation,2024-12-04,Quality Issue,3782.43
+404,3313,Return,2024-09-09,Changed Mind,1579.47
+405,3318,Return,2024-03-30,Product Not as Expected,820.43
+406,3319,Cancellation,2024-08-29,Late Delivery,1416.06
+407,3321,Return,2025-10-13,Quality Issue,4823.66
+408,3330,Return,2025-05-03,Damaged Product,2806.28
+409,3333,Cancellation,2024-12-04,Damaged Product,249.25
+410,3335,Return,2025-08-19,Late Delivery,4708.91
+411,3361,Return,2024-06-27,Quality Issue,231.46
+412,3365,Return,2025-10-29,Late Delivery,4075.85
+413,3378,Return,2024-09-07,Wrong Product,3872.85
+414,3385,Return,2025-01-19,Late Delivery,2246.2
+415,3405,Cancellation,2024-06-23,Wrong Product,1344.9
+416,3407,Cancellation,2024-07-17,Wrong Product,2483.51
+417,3410,Return,2025-04-02,Changed Mind,3883.87
+418,3411,Return,2024-01-07,Wrong Product,2275.85
+419,3428,Cancellation,2025-05-23,Product Not as Expected,4587.2
+420,3435,Return,2025-09-17,Changed Mind,4327.36
+421,3436,Cancellation,2025-09-24,Damaged Product,2689.71
+422,3438,Return,2025-01-31,Late Delivery,1928.16
+423,3440,Return,2025-07-09,Changed Mind,3066.2
+424,3449,Return,2025-06-01,Changed Mind,1876.22
+425,3456,Cancellation,2025-04-24,Wrong Product,2782.84
+426,3477,Return,2025-04-27,Late Delivery,2524.05
+427,3482,Cancellation,2024-06-29,Changed Mind,3417.49
+428,3490,Cancellation,2024-04-11,Quality Issue,24.92
+429,3495,Cancellation,2024-12-17,Quality Issue,1756.18
+430,3506,Cancellation,2024-08-27,Damaged Product,1306.0
+431,3514,Return,2024-03-01,Quality Issue,2510.02
+432,3518,Return,2024-08-20,Quality Issue,4547.36
+433,3525,Cancellation,2025-11-13,Damaged Product,2818.55
+434,3532,Cancellation,2024-01-13,Product Not as Expected,1914.15
+435,3539,Return,2025-04-14,Quality Issue,4966.62
+436,3544,Return,2024-04-05,Damaged Product,2586.25
+437,3545,Cancellation,2025-01-10,Wrong Product,2298.67
+438,3547,Cancellation,2024-05-09,Wrong Product,360.79
+439,3555,Return,2025-06-19,Quality Issue,3022.04
+440,3557,Return,2025-10-14,Changed Mind,459.36
+441,3563,Return,2024-07-02,Product Not as Expected,4660.86
+442,3579,Cancellation,2024-01-25,Product Not as Expected,2185.54
+443,3586,Return,2025-06-10,Changed Mind,411.41
+444,3587,Return,2024-09-25,Wrong Product,2984.29
+445,3605,Return,2024-04-30,Damaged Product,3935.44
+446,3606,Return,2024-09-07,Late Delivery,4876.45
+447,3610,Return,2025-01-21,Late Delivery,3324.89
+448,3642,Return,2025-01-27,Late Delivery,2775.61
+449,3645,Return,2024-06-05,Changed Mind,1158.49
+450,3668,Cancellation,2024-11-02,Late Delivery,2344.67
+451,3675,Cancellation,2024-08-03,Product Not as Expected,45.8
+452,3708,Return,2025-09-28,Changed Mind,2955.66
+453,3711,Return,2024-10-27,Damaged Product,1944.8
+454,3712,Return,2024-10-29,Damaged Product,3847.78
+455,3715,Return,2024-05-08,Wrong Product,3228.48
+456,3739,Cancellation,2024-08-19,Wrong Product,4048.63
+457,3741,Cancellation,2025-04-23,Quality Issue,389.95
+458,3751,Return,2025-10-18,Quality Issue,1347.75
+459,3762,Return,2024-04-16,Late Delivery,334.94
+460,3770,Cancellation,2025-05-26,Product Not as Expected,1819.13
+461,3781,Return,2025-12-26,Quality Issue,1929.53
+462,3783,Cancellation,2025-10-07,Changed Mind,2062.09
+463,3785,Cancellation,2024-04-13,Product Not as Expected,2169.33
+464,3786,Cancellation,2025-05-04,Quality Issue,3758.46
+465,3793,Cancellation,2024-12-10,Damaged Product,1425.49
+466,3794,Cancellation,2024-02-12,Product Not as Expected,4933.77
+467,3803,Return,2025-11-20,Wrong Product,3654.76
+468,3811,Return,2025-01-13,Product Not as Expected,669.75
+469,3815,Cancellation,2025-06-11,Product Not as Expected,1602.38
+470,3824,Return,2024-07-23,Wrong Product,3379.71
+471,3828,Cancellation,2025-10-16,Wrong Product,374.64
+472,3833,Return,2025-03-11,Product Not as Expected,2131.33
+473,3839,Cancellation,2024-08-26,Changed Mind,2862.53
+474,3842,Cancellation,2025-06-19,Product Not as Expected,827.93
+475,3843,Return,2024-06-08,Late Delivery,3478.53
+476,3845,Return,2024-06-12,Changed Mind,4618.96
+477,3851,Cancellation,2024-11-11,Damaged Product,4418.86
+478,3857,Cancellation,2024-02-25,Changed Mind,3271.45
+479,3867,Cancellation,2024-10-26,Quality Issue,1452.34
+480,3872,Return,2025-07-18,Product Not as Expected,2174.77
+481,3878,Return,2024-10-04,Damaged Product,1897.18
+482,3884,Return,2024-04-27,Changed Mind,861.99
+483,3888,Cancellation,2025-07-27,Changed Mind,4029.88
+484,3893,Return,2025-11-14,Quality Issue,360.48
+485,3910,Cancellation,2025-01-12,Product Not as Expected,4607.8
+486,3912,Return,2024-05-29,Damaged Product,4892.18
+487,3917,Return,2025-12-16,Late Delivery,2902.96
+488,3931,Cancellation,2024-12-04,Changed Mind,3520.13
+489,3936,Return,2025-06-12,Quality Issue,213.41
+490,3945,Cancellation,2025-07-12,Changed Mind,1677.51
+491,3949,Return,2024-03-16,Wrong Product,1494.37
+492,3950,Cancellation,2025-03-25,Product Not as Expected,4302.39
+493,3967,Return,2025-09-28,Product Not as Expected,2447.08
+494,3975,Return,2025-09-30,Quality Issue,2983.95
+495,3984,Cancellation,2024-03-14,Late Delivery,4330.42
+496,3992,Return,2025-10-27,Product Not as Expected,1448.83
+497,4000,Return,2025-10-02,Damaged Product,4554.24
+498,4030,Return,2025-03-30,Quality Issue,1934.71
+499,4040,Return,2025-04-27,Changed Mind,1832.19
+500,4047,Return,2024-09-21,Wrong Product,1242.19
+501,4058,Cancellation,2024-01-05,Product Not as Expected,2329.37
+502,4088,Return,2025-12-07,Changed Mind,2098.44
+503,4090,Return,2025-05-24,Damaged Product,722.48
+504,4099,Cancellation,2024-10-25,Product Not as Expected,299.92
+505,4104,Cancellation,2025-06-14,Changed Mind,3005.54
+506,4106,Cancellation,2025-04-11,Quality Issue,4309.05
+507,4112,Return,2024-02-04,Quality Issue,2847.79
+508,4117,Cancellation,2024-04-18,Changed Mind,3363.84
+509,4118,Return,2025-08-24,Late Delivery,3617.74
+510,4121,Cancellation,2025-07-14,Late Delivery,213.14
+511,4137,Return,2024-03-06,Late Delivery,1252.96
+512,4141,Cancellation,2025-08-09,Changed Mind,3475.92
+513,4145,Cancellation,2024-03-24,Quality Issue,2972.87
+514,4161,Return,2025-08-23,Damaged Product,2413.34
+515,4164,Cancellation,2024-06-19,Late Delivery,2775.6
+516,4204,Cancellation,2025-06-02,Quality Issue,2522.14
+517,4215,Return,2024-06-29,Late Delivery,430.96
+518,4216,Return,2025-03-20,Product Not as Expected,3023.85
+519,4226,Return,2024-11-12,Wrong Product,3944.95
+520,4228,Cancellation,2025-08-08,Wrong Product,1859.85
+521,4229,Return,2025-11-04,Quality Issue,3515.05
+522,4243,Return,2025-05-16,Quality Issue,2753.27
+523,4248,Cancellation,2025-08-04,Damaged Product,1687.63
+524,4265,Return,2024-10-09,Late Delivery,3777.74
+525,4274,Return,2024-09-22,Wrong Product,4723.77
+526,4287,Return,2024-09-30,Late Delivery,1937.22
+527,4293,Return,2025-02-27,Wrong Product,2188.56
+528,4294,Cancellation,2024-12-27,Wrong Product,1320.61
+529,4311,Cancellation,2025-11-22,Wrong Product,2856.49
+530,4318,Cancellation,2025-11-28,Wrong Product,2676.6
+531,4321,Return,2024-07-12,Wrong Product,2802.67
+532,4326,Return,2024-08-18,Quality Issue,3800.14
+533,4342,Return,2025-08-13,Quality Issue,1941.7
+534,4378,Return,2025-04-02,Quality Issue,4865.35
+535,4408,Return,2025-05-07,Changed Mind,2958.91
+536,4420,Cancellation,2025-12-24,Damaged Product,3720.99
+537,4425,Return,2024-11-30,Damaged Product,1457.43
+538,4432,Cancellation,2025-01-06,Wrong Product,3908.18
+539,4440,Return,2025-03-12,Quality Issue,1843.04
+540,4445,Return,2025-06-10,Wrong Product,800.13
+541,4451,Return,2024-12-14,Damaged Product,1344.27
+542,4454,Return,2025-07-10,Changed Mind,686.15
+543,4457,Return,2024-08-29,Damaged Product,3958.38
+544,4484,Cancellation,2025-03-01,Product Not as Expected,4752.59
+545,4486,Return,2025-06-27,Wrong Product,1437.93
+546,4493,Return,2024-08-04,Wrong Product,4991.96
+547,4500,Return,2024-03-02,Product Not as Expected,3371.78
+548,4522,Return,2024-03-02,Damaged Product,1031.47
+549,4534,Cancellation,2025-12-09,Changed Mind,4358.87
+550,4538,Return,2025-05-21,Changed Mind,494.96
+551,4541,Return,2024-08-31,Damaged Product,4004.34
+552,4542,Cancellation,2024-05-31,Late Delivery,1221.08
+553,4553,Cancellation,2024-11-19,Damaged Product,2733.06
+554,4592,Return,2024-09-25,Changed Mind,455.95
+555,4594,Cancellation,2024-08-22,Wrong Product,148.29
+556,4598,Cancellation,2025-01-20,Product Not as Expected,3616.65
+557,4599,Return,2024-09-26,Damaged Product,2445.91
+558,4600,Cancellation,2024-05-13,Product Not as Expected,2946.54
+559,4601,Return,2025-02-14,Damaged Product,4321.25
+560,4606,Cancellation,2025-01-24,Quality Issue,3334.17
+561,4614,Cancellation,2024-04-03,Wrong Product,4177.71
+562,4615,Return,2025-11-21,Wrong Product,2959.34
+563,4646,Return,2025-04-25,Damaged Product,347.95
+564,4648,Cancellation,2024-06-13,Product Not as Expected,874.01
+565,4651,Return,2024-08-31,Damaged Product,4890.53
+566,4662,Cancellation,2025-10-17,Damaged Product,3645.06
+567,4686,Cancellation,2024-10-09,Wrong Product,465.67
+568,4688,Cancellation,2025-08-09,Wrong Product,2453.26
+569,4691,Cancellation,2025-08-21,Changed Mind,3313.97
+570,4696,Return,2024-02-22,Changed Mind,2512.74
+571,4699,Cancellation,2025-11-19,Wrong Product,2777.97
+572,4749,Return,2025-08-17,Changed Mind,3543.7
+573,4752,Return,2025-02-01,Quality Issue,2978.29
+574,4757,Cancellation,2025-03-18,Wrong Product,2186.13
+575,4767,Return,2024-06-21,Wrong Product,3047.01
+576,4770,Cancellation,2025-12-09,Quality Issue,551.31
+577,4782,Return,2024-07-12,Changed Mind,1196.45
+578,4788,Return,2025-07-20,Wrong Product,4542.18
+579,4790,Cancellation,2024-07-25,Product Not as Expected,1650.73
+580,4805,Return,2025-02-09,Damaged Product,4760.82
+581,4814,Return,2024-10-22,Product Not as Expected,4369.11
+582,4816,Cancellation,2024-09-15,Product Not as Expected,1737.58
+583,4817,Return,2024-03-18,Damaged Product,3256.68
+584,4834,Cancellation,2025-01-09,Late Delivery,4503.29
+585,4838,Cancellation,2025-09-17,Damaged Product,4152.89
+586,4853,Cancellation,2024-10-26,Product Not as Expected,2961.97
+587,4857,Cancellation,2025-05-21,Wrong Product,4933.53
+588,4873,Return,2024-02-15,Late Delivery,1335.71
+589,4903,Return,2024-06-07,Product Not as Expected,2425.04
+590,4916,Cancellation,2025-07-23,Product Not as Expected,1784.3
+591,4927,Cancellation,2024-03-18,Wrong Product,2753.32
+592,4929,Cancellation,2024-02-19,Product Not as Expected,1076.61
+593,4945,Return,2024-02-02,Changed Mind,1543.5
+594,4950,Return,2024-11-27,Damaged Product,4624.69
+595,4962,Cancellation,2025-05-02,Damaged Product,1879.8
+596,4963,Return,2024-03-21,Product Not as Expected,1979.58
+597,4968,Cancellation,2024-06-15,Wrong Product,3580.65
+598,4987,Cancellation,2025-06-13,Changed Mind,4880.25
+599,4989,Return,2025-02-25,Damaged Product,3359.15
+600,4993,Return,2024-02-18,Product Not as Expected,578.68

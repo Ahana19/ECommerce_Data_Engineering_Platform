@@ -1,0 +1,44 @@
+{
+    "datasets": {
+        "customers": {
+            "source_file": "customers.csv",
+            "primary_key": "customer_id",
+            "ingestion_strategy": "upsert"
+        },
+        "products": {
+            "source_file": "products.csv",
+            "primary_key": "product_id",
+            "ingestion_strategy": "upsert"
+        },
+        "orders": {
+            "source_file": "orders.csv",
+            "primary_key": "order_id",
+            "ingestion_strategy": "upsert"
+        },
+        "order_items": {
+            "source_file": "order_items.csv",
+            "primary_key": "order_item_id",
+            "ingestion_strategy": "upsert"
+        },
+        "payments": {
+            "source_file": "payments.csv",
+            "primary_key": "payment_id",
+            "ingestion_strategy": "upsert"
+        },
+        "shipments": {
+            "source_file": "shipments.csv",
+            "primary_key": "shipment_id",
+            "ingestion_strategy": "upsert"
+        },
+        "returns": {
+            "source_file": "returns.csv",
+            "primary_key": "return_id",
+            "ingestion_strategy": "upsert"
+        },
+        "events": {
+            "source_file": "events.csv",
+            "primary_key": "event_id",
+            "ingestion_strategy": "append"
+        }
+    }
+}

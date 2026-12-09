@@ -1,26 +1,58 @@
 # Python virtual environment
 .venv/
+venv/
+env/
 
 # Python cache
 __pycache__/
 *.py[cod]
+*.pyo
 
-# Jupyter Notebook checkpoints
+# Jupyter and Databricks checkpoints
 .ipynb_checkpoints/
+.databricks/
 
-# Environment variables / secrets
+# Environment variables and secrets
 .env
 .env.*
+!.env.example
 
 # VS Code settings
 .vscode/
 
-# OS files
+# Operating system files
 .DS_Store
 Thumbs.db
+desktop.ini
 
 # Logs
+logs/
 *.log
 
 # Temporary files
 *.tmp
+*.temp
+*.bak
+
+# Spark generated output
+data/spark/
+spark-warehouse/
+metastore_db/
+derby.log/
+
+# Delta Lake generated tables and transaction logs
+data/delta/
+
+# Local DuckDB database
+data/warehouse/*.duckdb
+data/warehouse/*.wal
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
+
+# Test and coverage artifacts
+.pytest_cache/
+.coverage
+htmlcov/

@@ -1,0 +1,7 @@
+dataset,column,row_count,null_count,null_percentage,unique_count,duplicate_count
+orders,order_id,5000,0,0.0,5000,0
+orders,customer_id,5000,0,0.0,991,4009
+orders,order_date,5000,0,0.0,728,4272
+orders,order_status,5000,0,0.0,5,4995
+orders,payment_method,5000,0,0.0,5,4995
+orders,total_amount,5000,0,0.0,4976,24

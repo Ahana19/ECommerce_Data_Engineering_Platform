@@ -1,0 +1,50 @@
+{
+    "customers": {
+        "source_record_count": 1000,
+        "last_processed_record_count": 1000,
+        "new_records": 0,
+        "updated_records": 0
+    },
+    "products": {
+        "source_record_count": 200,
+        "last_processed_record_count": 200,
+        "new_records": 0,
+        "updated_records": 0
+    },
+    "orders": {
+        "source_record_count": 5000,
+        "last_processed_record_count": 5000,
+        "new_records": 0,
+        "updated_records": 0
+    },
+    "order_items": {
+        "source_record_count": 14938,
+        "last_processed_record_count": 14938,
+        "new_records": 0,
+        "updated_records": 0
+    },
+    "payments": {
+        "source_record_count": 5000,
+        "last_processed_record_count": 5000,
+        "new_records": 0,
+        "updated_records": 0
+    },
+    "shipments": {
+        "source_record_count": 5000,
+        "last_processed_record_count": 5000,
+        "new_records": 0,
+        "updated_records": 0
+    },
+    "returns": {
+        "source_record_count": 600,
+        "last_processed_record_count": 600,
+        "new_records": 0,
+        "updated_records": 0
+    },
+    "events": {
+        "source_record_count": 30000,
+        "last_processed_record_count": 30000,
+        "new_records": 0,
+        "updated_records": 0
+    }
+}
