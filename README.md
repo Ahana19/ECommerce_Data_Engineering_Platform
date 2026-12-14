@@ -1,9 +1,8 @@
-
 # E-commerce Data Engineering & AI Analytics Platform
 
-An end-to-end data engineering and analytics platform that simulates an e-commerce business and transforms raw transactional data into analytics-ready datasets using Python, PySpark, Delta Lake, and DuckDB.
+An end-to-end data engineering and analytics platform that simulates an e-commerce business and transforms raw transactional data into analytics-ready datasets using Python, PySpark, Delta Lake, DuckDB, and Databricks.
 
-The project implements a Medallion Architecture (Bronze, Silver, Gold), data quality validation, incremental ingestion, distributed data processing, and a Lakehouse storage layer. It is designed to support interactive business intelligence and AI-powered analytics.
+The project implements a Medallion Architecture (Bronze, Silver, Gold), metadata-driven ingestion, data quality validation, distributed processing, Lakehouse storage, and SQL-based business analytics. It includes both a local data engineering pipeline and a cloud-based implementation using Databricks Free Edition.
 
 ---
 
@@ -12,12 +11,13 @@ The project implements a Medallion Architecture (Bronze, Silver, Gold), data qua
 - Build an end-to-end data engineering pipeline.
 - Implement Bronze, Silver, and Gold data layers.
 - Perform batch and incremental data ingestion.
-- Implement data cleaning and validation.
+- Implement data cleaning and data quality validation.
 - Process datasets using PySpark.
 - Store processed datasets in Parquet and Delta Lake formats.
 - Build a DuckDB analytical warehouse.
-- Prepare business-ready datasets for Power BI.
-- Develop an AI-powered natural language analytics application.
+- Implement a Lakehouse architecture using Databricks.
+- Perform business analytics using SQL.
+- Prepare analytics-ready datasets for future BI and AI applications.
 
 ---
 
@@ -29,60 +29,64 @@ The project implements a Medallion Architecture (Bronze, Silver, Gold), data qua
 | Data Processing | Pandas, PySpark |
 | Distributed Processing | Apache Spark |
 | Lakehouse | Delta Lake |
+| Cloud Data Platform | Databricks Free Edition |
+| Data Governance | Unity Catalog |
 | Storage Formats | CSV, Parquet, Delta |
 | Data Warehouse | DuckDB |
 | Query Language | SQL |
 | Data Validation | Python, JSON-based Data Contracts |
-| Visualization | Power BI Desktop (planned) |
-| AI Application | Python, LLM, SQL (planned) |
 | Version Control | Git, GitHub |
-| Development Environment | VS Code |
+| Development Environment | VS Code, Databricks Workspace |
 
 ---
 
 ## Architecture
 
 ```text
-                 E-COMMERCE SOURCE DATA
-                          |
-                          v
-                 PYTHON DATA INGESTION
-                          |
-                          v
-                 +------------------+
-                 |   BRONZE LAYER   |
-                 |   Raw CSV Data   |
-                 +------------------+
-                          |
-                          v
-                 +------------------+
-                 |   SILVER LAYER   |
-                 | Cleaning &       |
-                 | Transformation   |
-                 +------------------+
-                          |
-                          v
-                 +------------------+
-                 |    GOLD LAYER    |
-                 | Facts &          |
-                 | Dimensions       |
-                 +------------------+
-                          |
-              +-----------+-----------+
-              |                       |
-              v                       v
-       DUCKDB WAREHOUSE         DELTA LAKE
-              |                       |
-              +-----------+-----------+
-                          |
-                          v
-                  ANALYTICS LAYER
-                          |
-              +-----------+-----------+
-              |                       |
-              v                       v
-           POWER BI              AI ANALYST
-           (Planned)              (Planned)
+                  E-COMMERCE SOURCE DATA
+                           |
+                           v
+                  PYTHON DATA INGESTION
+                           |
+                           v
+                  +------------------+
+                  |   BRONZE LAYER   |
+                  |   Raw CSV Data   |
+                  +------------------+
+                           |
+                           v
+                  +------------------+
+                  |   SILVER LAYER   |
+                  | Cleaning &       |
+                  | Transformation   |
+                  +------------------+
+                           |
+                           v
+                  +------------------+
+                  |    GOLD LAYER    |
+                  | Facts &          |
+                  | Dimensions       |
+                  +------------------+
+                           |
+              +------------+------------+
+              |                         |
+              v                         v
+       DUCKDB WAREHOUSE            DELTA LAKE
+              |                         |
+              |                         v
+              |                 DATABRICKS
+              |                 FREE EDITION
+              |                         |
+              |                 UNITY CATALOG
+              |                         |
+              |                 13 MANAGED DELTA
+              |                      TABLES
+              |                         |
+              +------------+------------+
+                           |
+                           v
+                    SQL ANALYTICS
+                    14 BUSINESS QUERIES
 ```
 
 ---
@@ -93,17 +97,45 @@ The project implements a Medallion Architecture (Bronze, Silver, Gold), data qua
 
 Stores raw ingested e-commerce datasets.
 
+- Eight source datasets in CSV format.
+- Metadata-driven ingestion configuration.
+- Append and upsert ingestion strategies.
+- Row-hash-based change detection.
+- Incremental data snapshots and ingestion metadata.
+
 ### 2. Silver Layer
 
 Contains cleaned and transformed datasets with standardized formats and validated business rules.
+
+- Data cleaning and standardization.
+- Duplicate and null handling.
+- Type conversions.
+- Referential integrity checks.
+- Pandas and PySpark implementations.
 
 ### 3. Gold Layer
 
 Contains analytics-ready fact and dimension tables organized using a star schema.
 
+- Fact orders.
+- Fact order items.
+- Customer dimension.
+- Product dimension.
+- Date dimension.
+
 ### 4. Delta Lake
 
 Stores Delta versions of all eight Silver and five Gold datasets.
+
+Implemented features:
+
+- ACID transactions.
+- Transaction history.
+- Time travel.
+- UPDATE and DELETE operations.
+- MERGE operations.
+- Schema enforcement and evolution.
+- VACUUM demonstration.
 
 ---
 
@@ -121,8 +153,7 @@ The platform contains eight simulated e-commerce datasets.
 | Shipments | 5,000 |
 | Returns | 600 |
 | Events | 30,000 |
-
-Total source records: **61,738**
+| **Total** | **61,738** |
 
 ---
 
@@ -140,9 +171,93 @@ The Gold layer contains five analytics-ready tables.
 
 ---
 
+## Databricks Implementation
+
+The local Lakehouse implementation was extended to Databricks Free Edition.
+
+### Databricks Environment
+
+- Databricks Free Edition workspace.
+- Serverless compute.
+- Apache Spark.
+- Unity Catalog.
+- Managed Delta tables.
+- Databricks SQL.
+
+### Bronze Data Upload
+
+Uploaded all eight local Bronze CSV datasets to a Unity Catalog volume:
+
+`workspace.ecommerce.bronze_volume`
+
+### Silver Layer
+
+Created eight managed Delta tables in the `workspace.ecommerce` schema.
+
+| Table | Records |
+|---|---:|
+| silver_customers | 1,000 |
+| silver_products | 200 |
+| silver_orders | 5,000 |
+| silver_order_items | 14,938 |
+| silver_payments | 5,000 |
+| silver_shipments | 5,000 |
+| silver_returns | 600 |
+| silver_events | 30,000 |
+
+### Gold Layer
+
+Created five managed Delta tables in the same schema.
+
+| Table | Records |
+|---|---:|
+| fact_orders | 5,000 |
+| fact_order_items | 14,938 |
+| dim_customers | 1,000 |
+| dim_products | 200 |
+| dim_date | 731 |
+
+### Data Validation
+
+Validated all 13 managed Delta tables against their expected record counts.
+
+| Validation Metric | Result |
+|---|---:|
+| Expected tables | 13 |
+| Passed | 13 |
+| Failed | 0 |
+| Silver records | 61,738 |
+| Gold records | 21,869 |
+
+**Validation Result: 13/13 tables passed.**
+
+### Databricks SQL Analytics
+
+Created a dedicated SQL analytics notebook named `ECommerce_SQL_Analytics` containing 14 business analysis queries.
+
+The analyses cover:
+
+1. Monthly revenue and order trends.
+2. Product category sales.
+3. Top 10 products by revenue.
+4. Customer performance by state.
+5. Order status analysis.
+6. Weekday versus weekend sales.
+7. Top 10 customers by lifetime value.
+8. Month-over-month revenue growth.
+9. Year-over-year revenue growth.
+10. Payment method analysis.
+11. Return analysis by category.
+12. Shipment status analysis.
+13. Delivery time by carrier.
+14. Customer repeat-purchase segmentation.
+
+---
+
 ## Key Engineering Features
 
 ### Data Ingestion
+
 - Metadata-driven ingestion configuration.
 - Append and upsert ingestion strategies.
 - Row-hash-based change detection.
@@ -150,6 +265,7 @@ The Gold layer contains five analytics-ready tables.
 - Ingestion metadata tracking.
 
 ### Data Quality
+
 - JSON-driven data contracts.
 - Null and duplicate checks.
 - Referential integrity validation.
@@ -157,20 +273,23 @@ The Gold layer contains five analytics-ready tables.
 - Data quality reports.
 
 ### Pipeline Orchestration
+
 - Config-driven Python pipeline.
 - Logging and error handling.
 - Failure detection and recovery.
 - Automated pipeline execution.
 
 ### PySpark
+
 - DataFrame transformations.
 - Filtering and joins.
 - Aggregations and window functions.
 - Partitioning and Parquet storage.
 - Spark Silver and Gold transformations.
-- Comparison against existing Pandas Gold outputs.
+- Comparison against existing Pandas outputs.
 
 ### Delta Lake
+
 - Delta table creation.
 - Transaction history.
 - Time travel.
@@ -182,22 +301,34 @@ The Gold layer contains five analytics-ready tables.
 - Validation of 13 Delta tables.
 
 ### SQL and DuckDB
+
 - Local analytical warehouse.
 - Star schema.
 - Business intelligence queries.
 - Revenue and product analytics.
 
+### Databricks
+
+- Bronze data upload to Unity Catalog Volume.
+- PySpark-based Silver transformations.
+- Gold fact and dimension table creation.
+- Managed Delta table storage.
+- Cross-table record-count validation.
+- SQL-based business analytics.
+
 ---
 
 ## Key Business Metrics
 
-Existing Gold and DuckDB analytics:
+Based on the local Gold and DuckDB order analytics:
 
 | Metric | Value |
 |---|---:|
 | Total Orders | 5,000 |
 | Total Revenue | ₹12,579,544.51 |
 | Average Order Value | ₹2,515.91 |
+
+Additional business insights include customer segmentation, category-wise revenue, payment distribution, shipment performance, and revenue growth analysis.
 
 ---
 
@@ -230,136 +361,4 @@ ECommerce/
 |   |-- data_validator.py
 |   |-- run_validation.py
 |   |-- validate_gold.py
-|   |-- validate_all_silver.py
-|
-|-- spark/
-|   |-- read_products.py
-|   |-- transform_products.py
-|   |-- product_sales_analysis.py
-|   |-- product_sales_ranking.py
-|   |-- partitioning_demo.py
-|   |-- write_partitioned_products.py
-|   |-- run_spark_pipeline.py
-|   |-- run_lakehouse_pipeline.py
-|   |-- silver_to_delta.py
-|   |-- gold_to_delta.py
-|   |-- validate_delta_lake.py
-|   |-- delta_products_demo.py
-|   |-- delta_table_history.py
-|   |-- delta_time_travel_demo.py
-|   |-- delta_update_delete_demo.py
-|   |-- delta_merge_demo.py
-|   |-- delta_schema_demo.py
-|   |-- delta_vacuum_demo.py
-|
-|-- sql/
-|   |-- analytics_queries.sql
-|   |-- create_database.py
-|   |-- run_query.py
-|
-|-- config/
-|   |-- ingestion_config.json
-|   |-- pipeline_config.json
-|   |-- spark_pipeline_config.json
-|
-|-- docs/
-|   |-- gold_data_dictionary.md
-|
-|-- logs/
-|
-|-- tests/
-|-- README.md
-|-- .gitignore
-```
-
----
-
-## Running the Project
-
-### 1. Clone the Repository
-
-```bash
-git clone <https://github.com/Ahana19/ECommerce_Data_Engineering_Platform.git>
-cd ECommerce_Data_Engineering_Platform
-```
-
-### 2. Create a Virtual Environment
-
-```bash
-python -m venv .venv
-```
-
-Activate it on Windows PowerShell:
-
-```powershell
-.venv\Scripts\Activate.ps1
-```
-
-### 3. Install Dependencies
-
-Install the required Python packages:
-
-```powershell
-pip install pandas pyspark delta-spark duckdb
-```
-
-### 4. Run the Python Pipeline
-
-```powershell
-python src/run_pipeline.py
-```
-
-### 5. Run the Spark Pipeline
-
-```powershell
-python spark/run_spark_pipeline.py
-```
-
-### 6. Run the Lakehouse Pipeline
-
-```powershell
-python spark/run_lakehouse_pipeline.py
-```
-
-**Note:** The Spark and Delta Lake components require compatible Java, Hadoop/Windows native binaries, and environment configuration. Refer to the project setup documentation before running them on another machine.
-
----
-
-## Current Project Status
-
-| Component | Status |
-|---|---|
-| Data Generation | Completed |
-| Bronze Ingestion | Completed |
-| Silver Transformations | Completed |
-| Gold Star Schema | Completed |
-| Data Quality Framework | Completed |
-| Incremental Ingestion | Completed |
-| Python Pipeline Orchestration | Completed |
-| DuckDB Warehouse | Completed |
-| PySpark Transformations | Completed |
-| Spark Pipeline Orchestration | Completed |
-| Delta Lake Operations | Completed |
-| Unified Lakehouse Pipeline | Completed |
-| Power BI Dashboard | Planned |
-| AI Data Analyst | Planned |
-| Deployment | Planned |
-
----
-
-## Future Enhancements
-
-- Interactive Power BI dashboards.
-- Natural language to SQL analytics.
-- AI-powered business insights.
-- Interactive charts and KPI visualizations.
-- GitHub portfolio documentation.
-- Free deployment of the analytics application.
-
----
-
-## Author
-
-Developed as an end-to-end data engineering and analytics portfolio project.
-
-**Core Focus:** Python | SQL | PySpark | Delta Lake | DuckDB | Data Engineering | Business Intelligence | AI Analytics
+|   |
